@@ -1,8 +1,8 @@
 [project]
-name = "mcp_rocq"  
+name = "iflow-mcp_angrysky56_mcp_rocq"  
 version = "0.1.0"
 description = "MCP server for advanced logical reasoning using Coq"
-requires-python = ">=3.12"
+requires-python = ">=3.11"
 dependencies = [
     "mcp>=1.0.0",
     "pydantic>=2.0.0"
